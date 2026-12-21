@@ -1,0 +1,51 @@
+{
+  "documentStandard" : "FORGESPHERE_MCP_RUNTIME_REQUIREMENTS",
+  "documentVersion" : "1.0",
+  "transport" : "STREAMABLE_HTTP",
+  "mcpPath" : "/mcp",
+  "deploymentTarget" : "CLOUD_RUN",
+  "authentication" : {
+    "mode" : "NONE"
+  },
+  "credentialSources" : {
+    "inbound" : "NONE",
+    "outbound" : "NONE"
+  },
+  "environment" : [ {
+    "name" : "UPSTREAM_BASE_URL",
+    "required" : false,
+    "kind" : "configuration"
+  }, {
+    "name" : "MCP_ALLOWED_HOSTS",
+    "required" : true,
+    "kind" : "configuration"
+  }, {
+    "name" : "MCP_ALLOWED_ORIGINS",
+    "required" : true,
+    "kind" : "configuration"
+  } ],
+  "operations" : {
+    "healthEndpointsEnabled" : true,
+    "metricsEndpointEnabled" : true,
+    "metricsPath" : "/metrics",
+    "traceContextPropagationEnabled" : false
+  },
+  "toolClasses" : [ {
+    "name" : "echo_text",
+    "level" : "READ"
+  }, {
+    "name" : "greet",
+    "level" : "READ"
+  }, {
+    "name" : "server_motto",
+    "level" : "READ"
+  }, {
+    "name" : "current_time",
+    "level" : "READ"
+  } ],
+  "secretPolicy" : {
+    "logSecretValues" : false,
+    "embedValuesInBundle" : false,
+    "resolveAtDeployment" : true
+  }
+}
