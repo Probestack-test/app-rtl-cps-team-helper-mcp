@@ -1,0 +1,143 @@
+{
+  "documentStandard" : "FORGESPHERE_MCP_DEFINITION",
+  "documentVersion" : "1.0",
+  "name" : "team-helper",
+  "displayName" : "Team Helper",
+  "description" : "A small server for the team with built-in tools, one resource and one prompt. It calls no other system.",
+  "version" : "1.0.0",
+  "targetProtocolVersion" : "2026-07-28",
+  "transport" : "STREAMABLE_HTTP",
+  "capabilities" : {
+    "tools" : { },
+    "resources" : { },
+    "prompts" : { }
+  },
+  "security" : {
+    "type" : "NONE"
+  },
+  "tools" : [ {
+    "name" : "echo_text",
+    "description" : "Returns the text it was given, unchanged.",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : {
+        "text" : {
+          "type" : "string",
+          "description" : "Any text."
+        }
+      },
+      "required" : [ "text" ]
+    },
+    "binding" : {
+      "type" : "BUILTIN",
+      "operation" : "ECHO",
+      "argument" : "text",
+      "template" : "",
+      "value" : ""
+    },
+    "bindingType" : "BUILTIN",
+    "builtin" : {
+      "type" : "BUILTIN",
+      "operation" : "ECHO",
+      "argument" : "text",
+      "template" : "",
+      "value" : ""
+    }
+  }, {
+    "name" : "greet",
+    "description" : "Greets a person by name.",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : {
+        "name" : {
+          "type" : "string",
+          "description" : "Who to greet."
+        }
+      },
+      "required" : [ "name" ]
+    },
+    "binding" : {
+      "type" : "BUILTIN",
+      "operation" : "TEMPLATE",
+      "argument" : "",
+      "template" : "Hello {{name}}, welcome to ForgeSphere.",
+      "value" : ""
+    },
+    "bindingType" : "BUILTIN",
+    "builtin" : {
+      "type" : "BUILTIN",
+      "operation" : "TEMPLATE",
+      "argument" : "",
+      "template" : "Hello {{name}}, welcome to ForgeSphere.",
+      "value" : ""
+    }
+  }, {
+    "name" : "server_motto",
+    "description" : "Returns the fixed motto of this server.",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : { }
+    },
+    "binding" : {
+      "type" : "BUILTIN",
+      "operation" : "CONSTANT",
+      "argument" : "",
+      "template" : "",
+      "value" : "Built in ForgeSphere, checked by MCP Access."
+    },
+    "bindingType" : "BUILTIN",
+    "builtin" : {
+      "type" : "BUILTIN",
+      "operation" : "CONSTANT",
+      "argument" : "",
+      "template" : "",
+      "value" : "Built in ForgeSphere, checked by MCP Access."
+    }
+  }, {
+    "name" : "current_time",
+    "description" : "Returns the current time of the server in UTC.",
+    "inputSchema" : {
+      "type" : "object",
+      "properties" : { }
+    },
+    "binding" : {
+      "type" : "BUILTIN",
+      "operation" : "CURRENT_TIME",
+      "argument" : "",
+      "template" : "",
+      "value" : ""
+    },
+    "bindingType" : "BUILTIN",
+    "builtin" : {
+      "type" : "BUILTIN",
+      "operation" : "CURRENT_TIME",
+      "argument" : "",
+      "template" : "",
+      "value" : ""
+    }
+  } ],
+  "resources" : [ {
+    "uri" : "docs://team-helper/about",
+    "name" : "about_this_server",
+    "description" : "What this server is for.",
+    "mimeType" : "text/markdown",
+    "text" : "# Team Helper\n\nIts tools echo text, greet a person, give a motto and tell the time. It calls no other system."
+  } ],
+  "prompts" : [ {
+    "name" : "greet_someone",
+    "description" : "Asks the agent to greet a person in one friendly sentence.",
+    "template" : "Greet {{name}} in one friendly sentence. You may call the greet tool first.",
+    "arguments" : [ {
+      "name" : "name",
+      "description" : "Who to greet.",
+      "required" : true
+    } ]
+  } ],
+  "runtimePolicy" : {
+    "logging" : true,
+    "metrics" : false,
+    "tracing" : false,
+    "retries" : false,
+    "circuitBreaker" : false
+  }
+}
