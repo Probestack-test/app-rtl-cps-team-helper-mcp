@@ -1,0 +1,259 @@
+{
+  "info" : {
+    "name" : "Team Helper",
+    "description" : "Generated MCP 2026-07-28 Streamable HTTP requests for team-helper. Set baseUrl (and apiKey/accessToken, if this server requires one) as collection variables before running these.",
+    "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable" : [ {
+    "key" : "baseUrl",
+    "value" : "https://replace-with-deployed-host",
+    "description" : "The deployed server's base URL."
+  }, {
+    "key" : "mcpPath",
+    "value" : "/mcp",
+    "description" : "The MCP endpoint path."
+  } ],
+  "item" : [ {
+    "name" : "server/discover",
+    "request" : {
+      "method" : "POST",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      }, {
+        "key" : "Accept",
+        "value" : "application/json, text/event-stream"
+      }, {
+        "key" : "MCP-Protocol-Version",
+        "value" : "2026-07-28"
+      }, {
+        "key" : "Mcp-Method",
+        "value" : "server/discover"
+      } ],
+      "url" : {
+        "raw" : "{{baseUrl}}{{mcpPath}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "{{mcpPath}}" ]
+      },
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"server/discover\",\n  \"params\" : {\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      }
+    }
+  }, {
+    "name" : "tools/call echo_text",
+    "request" : {
+      "method" : "POST",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      }, {
+        "key" : "Accept",
+        "value" : "application/json, text/event-stream"
+      }, {
+        "key" : "MCP-Protocol-Version",
+        "value" : "2026-07-28"
+      }, {
+        "key" : "Mcp-Method",
+        "value" : "tools/call"
+      }, {
+        "key" : "Mcp-Name",
+        "value" : "echo_text"
+      } ],
+      "url" : {
+        "raw" : "{{baseUrl}}{{mcpPath}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "{{mcpPath}}" ]
+      },
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"echo_text\",\n    \"arguments\" : {\n      \"text\" : \"string\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      }
+    }
+  }, {
+    "name" : "tools/call greet",
+    "request" : {
+      "method" : "POST",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      }, {
+        "key" : "Accept",
+        "value" : "application/json, text/event-stream"
+      }, {
+        "key" : "MCP-Protocol-Version",
+        "value" : "2026-07-28"
+      }, {
+        "key" : "Mcp-Method",
+        "value" : "tools/call"
+      }, {
+        "key" : "Mcp-Name",
+        "value" : "greet"
+      } ],
+      "url" : {
+        "raw" : "{{baseUrl}}{{mcpPath}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "{{mcpPath}}" ]
+      },
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"greet\",\n    \"arguments\" : {\n      \"name\" : \"string\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      }
+    }
+  }, {
+    "name" : "tools/call server_motto",
+    "request" : {
+      "method" : "POST",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      }, {
+        "key" : "Accept",
+        "value" : "application/json, text/event-stream"
+      }, {
+        "key" : "MCP-Protocol-Version",
+        "value" : "2026-07-28"
+      }, {
+        "key" : "Mcp-Method",
+        "value" : "tools/call"
+      }, {
+        "key" : "Mcp-Name",
+        "value" : "server_motto"
+      } ],
+      "url" : {
+        "raw" : "{{baseUrl}}{{mcpPath}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "{{mcpPath}}" ]
+      },
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"server_motto\",\n    \"arguments\" : { },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      }
+    }
+  }, {
+    "name" : "tools/call current_time",
+    "request" : {
+      "method" : "POST",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      }, {
+        "key" : "Accept",
+        "value" : "application/json, text/event-stream"
+      }, {
+        "key" : "MCP-Protocol-Version",
+        "value" : "2026-07-28"
+      }, {
+        "key" : "Mcp-Method",
+        "value" : "tools/call"
+      }, {
+        "key" : "Mcp-Name",
+        "value" : "current_time"
+      } ],
+      "url" : {
+        "raw" : "{{baseUrl}}{{mcpPath}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "{{mcpPath}}" ]
+      },
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"current_time\",\n    \"arguments\" : { },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      }
+    }
+  }, {
+    "name" : "resources/read docs://team-helper/about",
+    "request" : {
+      "method" : "POST",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      }, {
+        "key" : "Accept",
+        "value" : "application/json, text/event-stream"
+      }, {
+        "key" : "MCP-Protocol-Version",
+        "value" : "2026-07-28"
+      }, {
+        "key" : "Mcp-Method",
+        "value" : "resources/read"
+      }, {
+        "key" : "Mcp-Name",
+        "value" : "docs://team-helper/about"
+      } ],
+      "url" : {
+        "raw" : "{{baseUrl}}{{mcpPath}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "{{mcpPath}}" ]
+      },
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"resources/read\",\n  \"params\" : {\n    \"uri\" : \"docs://team-helper/about\",\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      }
+    }
+  }, {
+    "name" : "prompts/get greet_someone",
+    "request" : {
+      "method" : "POST",
+      "header" : [ {
+        "key" : "Content-Type",
+        "value" : "application/json"
+      }, {
+        "key" : "Accept",
+        "value" : "application/json, text/event-stream"
+      }, {
+        "key" : "MCP-Protocol-Version",
+        "value" : "2026-07-28"
+      }, {
+        "key" : "Mcp-Method",
+        "value" : "prompts/get"
+      }, {
+        "key" : "Mcp-Name",
+        "value" : "greet_someone"
+      } ],
+      "url" : {
+        "raw" : "{{baseUrl}}{{mcpPath}}",
+        "host" : [ "{{baseUrl}}" ],
+        "path" : [ "{{mcpPath}}" ]
+      },
+      "body" : {
+        "mode" : "raw",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"prompts/get\",\n  \"params\" : {\n    \"name\" : \"greet_someone\",\n    \"arguments\" : {\n      \"name\" : \"example\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "options" : {
+          "raw" : {
+            "language" : "json"
+          }
+        }
+      }
+    }
+  } ]
+}

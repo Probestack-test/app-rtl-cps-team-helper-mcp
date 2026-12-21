@@ -1,0 +1,33 @@
+{
+  "manifestVersion" : "1.0",
+  "resourceId" : "6b291ec54fce806037bb9bd1",
+  "artifactId" : "team-helper",
+  "targetProtocolVersion" : "2026-07-28",
+  "expectedCapabilities" : {
+    "tools" : 4,
+    "resources" : 1,
+    "prompts" : 1
+  },
+  "contractCoverage" : {
+    "note" : "No source contract was given, so tools and resources are not checked against one.",
+    "tools" : [ {
+      "name" : "echo_text",
+      "binding" : "BUILTIN"
+    }, {
+      "name" : "greet",
+      "binding" : "BUILTIN"
+    }, {
+      "name" : "server_motto",
+      "binding" : "BUILTIN"
+    }, {
+      "name" : "current_time",
+      "binding" : "BUILTIN"
+    } ],
+    "resources" : [ {
+      "name" : "about_this_server"
+    } ]
+  },
+  "mockEndpointPattern" : "{mockServiceBaseUrl}/v1/api/{mocks|private-mocks}/{mockUrl}/mcp",
+  "mockServiceOwner" : "Mock Service lifecycle stage (fsp-api-mock-svc)",
+  "note" : "This manifest only declares what the mock should expose once generated from this resource's design -- the mock server itself is generated, stored and run entirely by fsp-api-mock-svc, not by this bundle. It is not embedded here and has no file in this bundle; this manifest exists so the expected tool/resource/prompt counts can be checked against the mock actually generated for this resource."
+}
