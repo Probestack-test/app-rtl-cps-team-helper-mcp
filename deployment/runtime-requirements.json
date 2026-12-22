@@ -44,8 +44,8 @@
     "level" : "READ"
   } ],
   "secretPolicy" : {
-    "logSecretValues" : false,
     "embedValuesInBundle" : false,
-    "resolveAtDeployment" : true
+    "resolveAtDeployment" : true,
+    "logSecretValues" : false
   }
 }
