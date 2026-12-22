@@ -37,7 +37,7 @@
       },
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"server/discover\",\n  \"params\" : {\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"server/discover\",\n  \"params\" : {\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"version\" : \"1.0.0\",\n        \"name\" : \"postman\"\n      }\n    }\n  }\n}",
         "options" : {
           "raw" : {
             "language" : "json"
@@ -72,7 +72,7 @@
       },
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"echo_text\",\n    \"arguments\" : {\n      \"text\" : \"string\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"echo_text\",\n    \"arguments\" : {\n      \"text\" : \"string\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"version\" : \"1.0.0\",\n        \"name\" : \"postman\"\n      }\n    }\n  }\n}",
         "options" : {
           "raw" : {
             "language" : "json"
@@ -107,7 +107,7 @@
       },
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"greet\",\n    \"arguments\" : {\n      \"name\" : \"string\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"greet\",\n    \"arguments\" : {\n      \"name\" : \"string\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"version\" : \"1.0.0\",\n        \"name\" : \"postman\"\n      }\n    }\n  }\n}",
         "options" : {
           "raw" : {
             "language" : "json"
@@ -142,7 +142,7 @@
       },
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"server_motto\",\n    \"arguments\" : { },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"server_motto\",\n    \"arguments\" : { },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"version\" : \"1.0.0\",\n        \"name\" : \"postman\"\n      }\n    }\n  }\n}",
         "options" : {
           "raw" : {
             "language" : "json"
@@ -177,7 +177,7 @@
       },
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"current_time\",\n    \"arguments\" : { },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"tools/call\",\n  \"params\" : {\n    \"name\" : \"current_time\",\n    \"arguments\" : { },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"version\" : \"1.0.0\",\n        \"name\" : \"postman\"\n      }\n    }\n  }\n}",
         "options" : {
           "raw" : {
             "language" : "json"
@@ -212,7 +212,7 @@
       },
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"resources/read\",\n  \"params\" : {\n    \"uri\" : \"docs://team-helper/about\",\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"resources/read\",\n  \"params\" : {\n    \"uri\" : \"docs://team-helper/about\",\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"version\" : \"1.0.0\",\n        \"name\" : \"postman\"\n      }\n    }\n  }\n}",
         "options" : {
           "raw" : {
             "language" : "json"
@@ -247,7 +247,7 @@
       },
       "body" : {
         "mode" : "raw",
-        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"prompts/get\",\n  \"params\" : {\n    \"name\" : \"greet_someone\",\n    \"arguments\" : {\n      \"name\" : \"example\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"name\" : \"postman\",\n        \"version\" : \"1.0.0\"\n      }\n    }\n  }\n}",
+        "raw" : "{\n  \"jsonrpc\" : \"2.0\",\n  \"id\" : 1,\n  \"method\" : \"prompts/get\",\n  \"params\" : {\n    \"name\" : \"greet_someone\",\n    \"arguments\" : {\n      \"name\" : \"example\"\n    },\n    \"_meta\" : {\n      \"io.modelcontextprotocol/protocolVersion\" : \"2026-07-28\",\n      \"io.modelcontextprotocol/clientCapabilities\" : { },\n      \"io.modelcontextprotocol/clientInfo\" : {\n        \"version\" : \"1.0.0\",\n        \"name\" : \"postman\"\n      }\n    }\n  }\n}",
         "options" : {
           "raw" : {
             "language" : "json"

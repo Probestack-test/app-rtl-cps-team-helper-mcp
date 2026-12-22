@@ -105,8 +105,8 @@
     } ],
     "role" : "user",
     "messages" : [ {
-      "template" : "Greet {{name}} in one friendly sentence. You may call the greet tool first.",
-      "role" : "user"
+      "role" : "user",
+      "template" : "Greet {{name}} in one friendly sentence. You may call the greet tool first."
     } ]
   } ]
 }

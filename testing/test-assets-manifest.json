@@ -8,9 +8,9 @@
     "BUILTIN" : 4
   },
   "generatedTests" : {
-    "unit" : true,
     "protocol" : true,
-    "collection" : true
+    "collection" : true,
+    "unit" : true
   },
   "testCategories" : [ "POSITIVE", "NEGATIVE" ],
   "contractCoverage" : {
